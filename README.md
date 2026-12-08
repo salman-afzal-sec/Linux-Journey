@@ -23,3 +23,9 @@ Full journey of learning linux to building projects.
 18. `tail app.log` — Display the last 10 lines of a file
 19. `tail -f app.log` — Monitor a log file in real time as new lines are added
 20. `cp app.log app.log.bak` — Create a backup copy of a file
+
+## Day 2 — Bash Scripting & Automated Logging
+- Learned how the **shebang (`#!/bin/bash`)** tells Linux which interpreter to use to execute a script.
+- Built and ran my first executable automation script (`deploy.sh`) using `chmod +x` and `./deploy.sh`.
+- Understood how automation simplifies repetitive tasks and why maintaining persistent records matters in real-world deployments.
+- Created my first log file (`deployement.log`) and used the append operator (`>>`) to record deployment history without overwriting previous entries.
