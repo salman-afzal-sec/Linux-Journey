@@ -29,3 +29,6 @@ Full journey of learning linux to building projects.
 - Built and ran my first executable automation script (`deploy.sh`) using `chmod +x` and `./deploy.sh`.
 - Understood how automation simplifies repetitive tasks and why maintaining persistent records matters in real-world deployments.
 - Created my first log file (`deployement.log`) and used the append operator (`>>`) to record deployment history without overwriting previous entries.
+
+## Day 3 - Learning more commands
+- 
