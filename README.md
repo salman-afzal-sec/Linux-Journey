@@ -30,5 +30,31 @@ Full journey of learning linux to building projects.
 - Understood how automation simplifies repetitive tasks and why maintaining persistent records matters in real-world deployments.
 - Created my first log file (`deployement.log`) and used the append operator (`>>`) to record deployment history without overwriting previous entries.
 
-## Day 3 - Learning more commands
-- 
+
+## Day 3: Bash Scripting, Environment Configs, Disk Checks & Log Searching
+
+21. `mv me.log archived` – Move a file into an existing directory (or rename it)
+22. `echo 'echo "Deploying v1.0..."' > deploy.sh` – Overwrite `deploy.sh` with a command that prints a deployment message when executed
+23. `chmod +x deploy.sh` – Add execute permission so `deploy.sh` can be run directly
+24. `chmod -x deploy.sh` – Remove execute permission from `deploy.sh`
+25. `./deploy.sh` – Execute the `deploy.sh` script from the current directory
+26. `echo 'whoami' >> deploy.sh` – Append a `whoami` command to `deploy.sh`
+27. `echo 'date' >> deploy.sh` – Append a `date` command to `deploy.sh`
+28. `Shebang (#!...)` – First-line script header telling the system which interpreter runs the file
+29. `#!/bin/bash` – Bash shebang specifying `/bin/bash` as the script interpreter
+30. `df -h | grep "/"` – Filter human-readable disk usage output to show root/mount lines matching `/`
+31. `df -hT` – Display human-readable disk space along with filesystem types
+32. `df -h --total` – Display human-readable disk space with a total summary row at the bottom
+33. `grep -i "word" app.log` – Search for a word in `app.log` case-insensitively
+34. `grep -ir "home" ~/Salman-life` – Recursively search for `"home"` across directories case-insensitively
+35. `grep -in "lorem" app.log` – Search for `"lorem"` case-insensitively and show matching line numbers
+36. `grep -rin "hello" ~/Salman-life` – Recursively search for `"hello"` case-insensitively with line numbers
+37. `tail -n 5 deployment.log` – Display the last 5 lines of `deployment.log`
+38. `echo "Deploying app..."` – Print a status message to standard output (double quotes allow variable expansion)
+39. `echo 'echo "Deploying app..."' >> deploy.sh` – Append an `echo` statement to `deploy.sh` using single quotes for literal text
+40. `touch config.env` – Create an empty `config.env` configuration file
+41. `source config.env` – Load variables from `config.env` into the current shell session
+42. `echo $APP_ENV` – Print the value of the `APP_ENV` environment variable
+43. `>` (Single redirect) – Overwrite target file contents with new output (replaces existing data)
+44. `>>` (Double redirect) – Append new output to the end of a file while keeping existing content
+
