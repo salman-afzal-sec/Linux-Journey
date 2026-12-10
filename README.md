@@ -58,3 +58,22 @@ Full journey of learning linux to building projects.
 43. `>` (Single redirect) – Overwrite target file contents with new output (replaces existing data)
 44. `>>` (Double redirect) – Append new output to the end of a file while keeping existing content
 
+## Day 4: Process Monitoring, Job Control, Signals & System Load
+
+45. `ps aux | grep <name>` - List all running processes and filter results matching `<name>`
+46. `top` - Launch interactive real-time process and resource monitor
+47. `htop` - Launch interactive, visual process viewer
+48. `fg` - Bring a background job back into the foreground
+49. `kill %1` - Terminate background job number `1`
+50. `kill <PID>` - Send graceful termination signal (`SIGTERM`) to a process by its PID
+51. `ps aux | grep sleep` - Filter running processes to find active `sleep` commands
+52. `pgrep word` - Find and display PIDs of processes matching `word`
+53. `kill -9 <PID>` - Force-kill (`SIGKILL`) an unresponsive process by its PID
+54. `top -bn1` - Capture a single plain-text snapshot of `top` in batch mode
+55. `head -n 15` - Display the first 15 lines of output
+56. `uptime` - Show how long the system/session has been running, active users, and load averages
+57. `us (User Space)` - Percentage of CPU used by user applications and scripts
+58. `sy (System / Kernel Space)` - Percentage of CPU used by the Linux kernel
+59. `id (Idle)` - Percentage of CPU currently free/idle
+60. `top -bn1 | tail -n 3` - Capture a single plain-text `top` snapshot and view the last 3 lines
+
